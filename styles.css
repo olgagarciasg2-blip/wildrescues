@@ -123,3 +123,16 @@ th {
 tr:nth-child(odd) {
     background-color: #deccba;
 }
+form {
+    width: auto;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 20px;
+}
+
+.btn {
+    grid-column: 1 / span 2;
+}
